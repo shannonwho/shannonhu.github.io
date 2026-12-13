@@ -1,0 +1,41 @@
+---
+layout: default
+title: Writing
+section: writing
+description: Notes from Shannon Hu.
+---
+<article class="page wrap">
+  <p class="kicker">writing</p>
+  <h1>writing</h1>
+
+  {% if site.posts.size == 0 %}
+    <div class="quiet">
+      <svg class="rest" viewBox="0 0 148 56" aria-hidden="true" focusable="false">
+        <g fill="none" stroke="currentColor" stroke-width="1">
+          <path d="M14 8 H140"/>
+          <path d="M12 18 H142"/>
+          <path d="M14 28 H138"/>
+          <path d="M16 38 H140"/>
+          <path d="M14 48 H134"/>
+        </g>
+        <path d="M12 8 V48" fill="none" stroke="currentColor" stroke-width="1.4"/>
+        <rect x="66" y="18" width="16" height="7" fill="currentColor"/>
+      </svg>
+      <p>first post coming soon</p>
+    </div>
+  {% else %}
+    <ol class="entries posts">
+      {% for post in site.posts %}
+        <li>
+          <p class="when"><time datetime="{{ post.date | date: '%Y-%m-%d' }}">{{ post.date | date: "%-d %B %Y" }}</time></p>
+          <div>
+            <h2><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h2>
+            {% if post.summary %}
+              <p>{{ post.summary }}</p>
+            {% endif %}
+          </div>
+        </li>
+      {% endfor %}
+    </ol>
+  {% endif %}
+</article>

@@ -1,0 +1,30 @@
+title: Shannon Hu
+description: Shannon Hu is a founding solutions engineer at Linear. A personal site.
+url: https://www.shannonhu.xyz
+baseurl: ""
+markdown: kramdown
+timezone: America/Los_Angeles
+# GitHub Pages defaults to Primer. This site has its own layouts.
+theme: null
+
+kramdown:
+  input: GFM
+
+# Future posts only need title, date, and an optional summary.
+# Layout and permalink are applied here so a dropped-in markdown file is enough.
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+      permalink: /writing/:title/
+      section: writing
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - .bundle
+  - README.md
+  - .gitignore

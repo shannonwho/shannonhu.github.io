@@ -1,6 +1,6 @@
 # shannonhu.xyz
 
-Personal site for Shannon Hu. Hand-written HTML, one stylesheet, a little vanilla JavaScript, and the Jekyll that GitHub Pages already runs.
+Personal site for Shannon Hu. Hand-written HTML, one stylesheet, and the Jekyll that GitHub Pages already runs.
 
 ## Add a post
 

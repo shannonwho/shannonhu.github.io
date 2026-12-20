@@ -9,13 +9,17 @@
   <meta name="theme-color" content="#FBF6EF">
   <link rel="canonical" href="https://www.shannonhu.xyz/">
   <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
-  <link rel="preload" href="/assets/fonts/fraunces-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/eb-garamond-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/noto-serif-sc-huxin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/assets/css/site.css">
 </head>
 <body>
   <a class="skip" href="#content">Skip to content</a>
   <header class="site-header wrap">
-  <a class="wordmark" href="/">Shannon Hu</a>
+  <a class="wordmark" href="/">
+    <span class="latin">Shannon Hu</span>
+    <span class="zh" lang="zh">胡欣</span>
+  </a>
   <nav aria-label="Site">
     <a href="/work/" >work</a>
     <a href="/projects/" >projects</a>
@@ -24,8 +28,8 @@
 </header>
 
   <main id="content">
-    <section class="hero wrap" aria-labelledby="name">
-  <h1 id="name"><span class="latin">Shannon Hu</span> <span class="zh" lang="zh">胡欣</span></h1>
+    <section class="hero wrap">
+  <h1 class="visually-hidden">Shannon Hu</h1>
 
   <div class="score">
     <div class="staves" aria-hidden="true">
@@ -34,21 +38,16 @@
       <div class="stave"><span class="bar"></span><i></i><i></i><i></i><i></i><i></i></div>
     </div>
 
-    <p class="mark">enterprise systems</p>
-
-    <figure class="note note-piano" data-order="1" data-stave="1" data-line="2" data-x="18" data-stave-sm="1" data-line-sm="2" data-x-sm="34" data-dx="-18" data-dy="-12" data-r="-4">
+    <figure class="note note-piano" data-order="1" data-stave="1" data-line="2" data-x="30" data-stave-sm="1" data-line-sm="2" data-x-sm="34" data-dx="-16" data-dy="-12" data-r="-4">
       <img src="/assets/img/piano.webp" width="759" height="800" alt="Shannon playing a white grand piano under a tree" draggable="false">
-      <figcaption>piano</figcaption>
     </figure>
 
-    <figure class="note note-tram" data-order="2" data-stave="0" data-line="2" data-x="64" data-stave-sm="0" data-line-sm="2" data-x-sm="58" data-dx="16" data-dy="14" data-r="3">
+    <figure class="note note-tram" data-order="2" data-stave="0" data-line="2" data-x="68" data-stave-sm="0" data-line-sm="2" data-x-sm="58" data-dx="14" data-dy="12" data-r="3">
       <img src="/assets/img/tram.webp" width="625" height="800" alt="Shannon in a red beret walking beside a yellow tram at sunset" draggable="false">
-      <figcaption>travel</figcaption>
     </figure>
 
-    <figure class="note note-hiking" data-order="3" data-stave="2" data-line="2" data-x="80" data-stave-sm="2" data-line-sm="2" data-x-sm="64" data-dx="12" data-dy="-14" data-r="-3">
+    <figure class="note note-hiking" data-order="3" data-stave="2" data-line="2" data-x="70" data-stave-sm="2" data-line-sm="2" data-x-sm="64" data-dx="10" data-dy="-10" data-r="-3">
       <img src="/assets/img/hiking.webp" width="712" height="800" alt="Shannon in a blue beanie and hiking gear, standing by a trail sign in high mountains" draggable="false">
-      <figcaption>wellness &amp; hiking</figcaption>
     </figure>
 
     <svg class="thread" aria-hidden="true" focusable="false">
@@ -56,17 +55,17 @@
     </svg>
   </div>
 
-  <p class="caption">motif — a short theme that keeps returning in different voices. most of my life looks like noise until you hear the thread.</p>
-  <p class="facets">piano · travel · wellness &amp; hiking</p>
+  <div class="intro">
+    <p class="caption">motif — a short theme that keeps returning in different voices. most of my life looks like noise until you hear the thread.</p>
+    <!-- DRAFT: needs Shannon's rewrite -->
+    <div class="bio">
+      <p>Shannon Hu is the founding solutions engineer at Linear, in San Francisco. For a decade she has sat between systems and people, translating data, infrastructure, and observability for the humans using them.</p>
+      <p>She is methodical and intentional about enterprise problems, with a first-principles eye on product. Any sustainable solution must balance top-down design thinking with thoughtful bottom-up implementation. Nothing excites her more than seeing great tools find their power users.</p>
+      <p>Other voices keep returning. Piano, travel, an east-and-west background, nature, hiking, marathons, baking, art, and psychology. The work itself runs across AI infrastructure, LLM evaluation, distributed databases, observability, and devtools. She speaks English, Chinese, and Hokkien.</p>
+    </div>
+    <!-- /DRAFT -->
+  </div>
 </section>
-
-<!-- DRAFT: needs Shannon's approval -->
-<section class="bio wrap">
-  <p>Shannon Hu is the founding solutions engineer at Linear, in San Francisco. For a decade she has sat between systems and people, translating data, infrastructure, and observability for the humans using them.</p>
-  <p>She is methodical and intentional about enterprise problems, with a first-principles eye on product. Any sustainable solution must balance top-down design thinking with thoughtful bottom-up implementation. Nothing excites her more than seeing great tools find their power users.</p>
-  <p>Other voices keep returning. Piano, travel, an east-and-west background, nature, hiking, marathons, baking, art, and psychology. The work itself runs across AI infrastructure, LLM evaluation, distributed databases, observability, and devtools. She speaks English, Chinese, and Hokkien.</p>
-</section>
-<!-- /DRAFT -->
 
   </main>
   <footer class="site-footer wrap">

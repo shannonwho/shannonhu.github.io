@@ -199,7 +199,7 @@ main {
 /* Homepage */
 
 .hero {
-  height: clamp(700px, calc(100svh - 5rem), 880px);
+  height: clamp(760px, calc(100svh - 3.5rem), 940px);
   display: flex;
   flex-direction: column;
   padding-top: 0.85rem;
@@ -238,13 +238,13 @@ main {
   position: relative;
   flex: 1 1 auto;
   min-height: 280px;
-  margin-top: 0.4rem;
+  margin-top: 1.7rem;
   user-select: none;
 }
 
 .staves {
   position: absolute;
-  inset: 5% 0 7%;
+  inset: 16% 0 16%;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
@@ -322,25 +322,21 @@ main {
   white-space: nowrap;
 }
 
-.note-danube figcaption,
-.note-hiking figcaption,
-.note-horse figcaption {
+.note-tram figcaption,
+.note-hiking figcaption {
   left: auto;
-  right: calc(100% + 0.4rem);
+  right: calc(100% + 0.45rem);
 }
 
-.note-piano { --dx: -34px; --dy: -18px; --r: -6deg; --mw: 290px; --mh: 236px; }
-.note-tram { --dx: 28px; --dy: 24px; --r: 4deg; --mw: 230px; --mh: 228px; }
-.note-focaccia { --dx: 22px; --dy: -32px; --r: 7deg; --mw: 188px; --mh: 168px; }
-.note-horse { --dx: 24px; --dy: 30px; --r: -4deg; --mw: 270px; --mh: 220px; }
-.note-danube { --dx: -24px; --dy: 28px; --r: 5deg; --mw: 230px; --mh: 228px; }
-.note-hiking { --dx: 16px; --dy: -28px; --r: -5deg; --mw: 240px; --mh: 224px; }
+.note-piano { --dx: -18px; --dy: -12px; --r: -4deg; --mw: 248px; --mh: 214px; }
+.note-tram { --dx: 16px; --dy: 14px; --r: 3deg; --mw: 196px; --mh: 214px; }
+.note-hiking { --dx: 12px; --dy: -10px; --r: -3deg; --mw: 200px; --mh: 188px; }
 
 .mark {
   position: absolute;
   z-index: 3;
-  left: 45%;
-  top: 18%;
+  left: 44%;
+  top: 58%;
   margin: 0;
   font-family: var(--sans);
   font-size: 0.68rem;
@@ -528,6 +524,115 @@ main {
   font-style: italic;
 }
 
+.roles {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  margin: 3.6rem 0 0;
+  border-top: 1px solid var(--rule);
+}
+
+.role-card {
+  grid-column: span 2;
+  padding: 2.15rem 1.55rem 2.35rem 0;
+  border-bottom: 1px solid var(--rule);
+}
+
+.role-card:nth-child(2),
+.role-card:nth-child(3) {
+  padding-left: 1.55rem;
+  border-left: 1px solid var(--rule);
+}
+
+.role-card-wide {
+  grid-column: span 3;
+  padding-right: 2rem;
+}
+
+.role-card-edu {
+  padding-left: 1.7rem;
+  border-left: 1px solid var(--rule);
+}
+
+.logo {
+  display: block;
+  width: 2.15rem;
+  height: 2.15rem;
+  color: #6d5646;
+}
+
+.logo-datadog {
+  width: 2.35rem;
+  height: 2.35rem;
+}
+
+.logo-perficient {
+  width: 1.85rem;
+  height: 2.05rem;
+}
+
+.edu-mark {
+  margin: 0;
+  height: 2.15rem;
+  display: flex;
+  align-items: center;
+  font-family: var(--sans);
+  font-size: 0.68rem;
+  letter-spacing: 0.16em;
+  text-transform: lowercase;
+  color: var(--soft);
+}
+
+.role-card h2,
+.spread h2 {
+  margin: 0.85rem 0 0;
+  font-size: clamp(1.45rem, 2vw, 1.75rem);
+  font-weight: 520;
+  letter-spacing: -0.02em;
+  line-height: 1.15;
+  font-variation-settings: "opsz" 72, "wght" 520;
+}
+
+.role-card .role,
+.spread .role {
+  margin-top: 0.45rem;
+}
+
+.role-card .when,
+.spread .when {
+  margin-top: 0.2rem;
+}
+
+.role-card p,
+.spread p {
+  margin: 0.7rem 0 0;
+  max-width: 38ch;
+}
+
+.role-card .when + .role {
+  margin-top: 0.85rem;
+}
+
+.spread {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  margin: 3.1rem 0 0;
+  border-top: 1px solid var(--rule);
+  border-bottom: 1px solid var(--rule);
+}
+
+.spread article {
+  padding: 2.1rem 1.7rem 2.3rem 0;
+}
+
+.spread article + article {
+  padding-left: 1.7rem;
+  border-left: 1px solid var(--rule);
+}
+
+.spread .links {
+  margin-top: 1.15rem;
+}
+
 .quiet {
   margin-top: 3.25rem;
 }
@@ -606,26 +711,17 @@ main {
 
   .score {
     flex: none;
-    height: 520px;
-    margin-top: 1.15rem;
+    height: 700px;
+    margin-top: 1.7rem;
   }
 
   .staves {
-    inset: 4% 0 10%;
+    inset: 11% 0 12%;
   }
 
-  .stave:nth-child(3) {
-    display: none;
-  }
-
-  .note[data-sm="hide"] {
-    display: none;
-  }
-
-  .note {
-    --mh: 158px !important;
-    --mw: 176px !important;
-  }
+  .note-piano { --mh: 124px !important; --mw: 140px !important; }
+  .note-tram { --mh: 128px !important; --mw: 120px !important; }
+  .note-hiking { --mh: 124px !important; --mw: 132px !important; }
 
   .note figcaption {
     display: none;
@@ -633,23 +729,51 @@ main {
 
   .mark {
     left: 0;
+    right: auto;
     top: auto;
-    bottom: 0;
+    bottom: 0.1rem;
     letter-spacing: 0.14em;
+  }
+
+  .caption {
+    margin-top: 1.35rem;
   }
 
   .facets {
     display: block;
   }
 
-  .caption {
-    margin-top: 0.85rem;
-  }
-
   .entries > li {
     grid-template-columns: 1fr;
     row-gap: 0.15rem;
     padding: 1.5rem 0 1.65rem;
+  }
+
+  .roles,
+  .spread {
+    grid-template-columns: 1fr;
+    margin-top: 2.6rem;
+  }
+
+  .role-card,
+  .role-card-wide,
+  .role-card-edu,
+  .role-card:nth-child(2),
+  .role-card:nth-child(3),
+  .spread article,
+  .spread article + article {
+    grid-column: auto;
+    padding: 1.7rem 0 1.85rem;
+    border-left: 0;
+  }
+
+  .spread article + article {
+    border-top: 1px solid var(--rule);
+  }
+
+  .role-card p,
+  .spread p {
+    max-width: none;
   }
 
   .when {

@@ -4,9 +4,8 @@
    onto the lines. Leaving, or lifting a finger, lets them drift back.
    Reduced motion keeps the settled score and draws no thread. */
 (function () {
-  var hero = document.querySelector(".hero");
   var score = document.querySelector(".score");
-  if (!hero || !score) return;
+  if (!score) return;
 
   var reduce = window.matchMedia("(prefers-reduced-motion: reduce)");
   var narrow = window.matchMedia("(max-width: 760px)");
@@ -153,15 +152,15 @@
     wake();
   }
 
-  hero.addEventListener("pointermove", function (e) {
+  score.addEventListener("pointermove", function (e) {
     if (e.pointerType === "touch") return;
     engage();
   });
-  hero.addEventListener("pointerleave", function (e) {
+  score.addEventListener("pointerleave", function (e) {
     if (e.pointerType === "touch") return;
     release();
   });
-  hero.addEventListener("pointerdown", function (e) {
+  score.addEventListener("pointerdown", function (e) {
     if (e.pointerType === "mouse") return;
     engage();
   });
@@ -169,8 +168,8 @@
     if (e.pointerType === "mouse") return;
     release();
   }
-  hero.addEventListener("pointerup", endTouch);
-  hero.addEventListener("pointercancel", endTouch);
+  score.addEventListener("pointerup", endTouch);
+  score.addEventListener("pointercancel", endTouch);
 
   if (window.ResizeObserver) {
     var ro = new ResizeObserver(function () { place(); });

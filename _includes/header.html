@@ -1,0 +1,11 @@
+<header class="site-header wrap">
+  <a class="wordmark" href="{{ '/' | relative_url }}">
+    <span class="latin">Shannon Hu</span>
+    <span class="zh" lang="zh">胡欣</span>
+  </a>
+  <nav aria-label="Site">
+    <a href="{{ '/work/' | relative_url }}" {% if page.section == "work" %}aria-current="page"{% endif %}>work</a>
+    <a href="{{ '/projects/' | relative_url }}" {% if page.section == "projects" %}aria-current="page"{% endif %}>projects</a>
+    <a href="{{ '/writing/' | relative_url }}" {% if page.section == "writing" %}aria-current="page"{% endif %}>writing</a>
+  </nav>
+</header>
